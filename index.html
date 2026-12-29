@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Muhammad Adnan Naz, Salesforce consultant and developer</title>
+<meta name="description" content="Salesforce consultant and developer with five certifications. Projects across Sales, Service and Experience Cloud.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;700&family=Unbounded:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--sea:#0b3a4d;--deep:#072a39;--sun:#ffd166;--coral:#ff7d5c;--text:#f2fbfd;--soft:#b5d5de}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--sea);color:var(--text);font:17px/1.55 Onest,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,dl,dd{margin:0}h1,h2{font-family:Unbounded,Onest,system-ui,sans-serif;font-weight:700;line-height:1.12;letter-spacing:-.02em;text-wrap:balance}
+h1{font-size:clamp(29px,3.5vw,48px)}h2{font-size:clamp(25px,2.7vw,38px)}h3{font-size:18px;color:var(--sun)}p{max-width:62ch}
+a{color:inherit;text-underline-offset:3px}:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+nav{position:absolute;z-index:4;inset:0 0 auto;display:flex;flex-wrap:wrap;gap:0 22px;padding:14px max(5vw,16px);align-items:center}nav b{margin-right:auto;font-size:18px}nav a{padding:9px 0;text-decoration:none;font-weight:500}nav a:hover{text-decoration:underline}
+.tour{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);background:radial-gradient(circle at 68vw 46vh,#1c7186 0,var(--sea) 58vw) fixed}
+.story{padding-left:max(5vw,16px);padding-right:24px;grid-row:1;grid-column:1}.stage{grid-row:1;grid-column:2;position:sticky;top:0;height:100vh;overflow:hidden}
+canvas{display:block;width:100%;height:100%;cursor:grab}
+.story section{min-height:100vh;display:flex;flex-direction:column;justify-content:center;padding:80px 0;gap:16px}
+.story ul{padding-left:20px}.story li{margin-bottom:6px}.story li::marker{color:var(--coral)}.kind,.tools{color:var(--soft)}.tools{font-size:15.5px}.story h3{margin-bottom:-10px}
+.lead{font-size:19px}.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:99px;font-weight:700;text-decoration:none;border:2px solid var(--sun)}.main{background:var(--sun);color:var(--deep)}
+.tag{position:absolute;left:0;top:0;padding:7px 13px;border-radius:99px;background:#fff;color:var(--deep);font-weight:700;font-size:14px;text-decoration:none;white-space:nowrap;transition:opacity .35s}.tag:hover{background:var(--sun)}
+.near .tag{opacity:0;pointer-events:none;visibility:hidden}
+.nogl .tour{grid-template-columns:minmax(0,1fr)}.nogl .stage{display:none}.nogl .story section{min-height:0}
+@media(max-width:820px){.tour{display:block}.stage{height:44vh;z-index:2;background:linear-gradient(#17647a 80%,#17647a00)}.story{padding-inline:max(5vw,16px)}.story section{min-height:58vh;padding:34px 0 70px;justify-content:start;scroll-margin-top:44vh}.story #home{min-height:0}nav b{width:100%}nav{padding-top:10px;gap:0 18px}nav a{font-size:15px}.tag{font-size:13px;padding:5px 10px}}
+</style>
+<nav aria-label="Main"><b>Muhammad Adnan Naz</b><a href="#resort">Projects</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
+<main><div class="tour"><div class="stage" id="stage"><canvas id="city" role="img" aria-label="A 3D model city with five districts, one for each project, connected to a central Salesforce tower"></canvas></div>
+<div class="story">
+<section id="home"><h1>Five businesses run on Salesforce I helped build</h1><p class="lead">I'm a Salesforce consultant and developer with five certifications. Each district in this city is a real project. Scroll to visit them, or choose one.</p><div class="btns"><a class="btn main" href="#resort">Start the tour</a><a class="btn" href="#contact">Contact me</a></div></section>
+<section id="resort"><h2>One reservations platform for a whole resort</h2><p class="kind">Resort and leisure business. Live, with work continuing.</p><p>Activity scheduling, member requests and reservations had to come together across departments.</p><h3>What I built</h3><ul><li>Every Experience Cloud page, for instructors and members</li><li>GoMeddo scheduling for winter lessons, summer activities and the spa</li><li>Email-to-Case, with Omni-Channel routing to the right department</li><li>Gmail and Outlook sync using Einstein Activity Capture</li></ul><h3>The hard part</h3><p>A spa slot is only real if the therapist and the room are both free. A group lesson can need several instructors at once. Every resource is checked before a booking is confirmed.</p></section>
+<section id="venues"><h2>More than 20 venues, one booking site</h2><p class="kind">Multi-location hospitality group. Live.</p><p>The old scheduling system could not keep up with growth. The group wanted one CRM for customers and event requests.</p><h3>What I built</h3><ul><li>The complete Experience Cloud site, with custom pages in LWC and Apex</li><li>GoMeddo configuration and the Flows behind each booking</li><li>A booking flow that works the way the client's team was used to</li></ul><h3>The hard part</h3><p>Every venue had its own pages, values, responses and emails. We designed the location structure in GoMeddo, so the site fills in the right details when a customer picks a venue.</p></section>
+<section id="travel"><h2>Group travel, from airfare to commission</h2><p class="kind">Entertainment and hospitality company. Live, with ongoing support.</p><p>Guest details sat in several systems, and winter brought a peak in group reservations.</p><h3>What I built</h3><ul><li>A module for individual and group reservations, airfare and hotels across several properties</li><li>Sales rep assignment and commission tracking</li><li>Scheduled, scripted Data Loader jobs that bring guest and lodging data into Salesforce</li></ul><h3>My part</h3><p>I support the live Service Cloud platform and add new modules.</p></section>
+<section id="health"><h2>Health requests that reach the right team</h2><p class="kind">Public health organization. Live, and I was on the original build team.</p><p>The department handled many types of request and kept its records in an older database.</p><h3>What I built</h3><ul><li>The complete Email-to-Case module, including assignment rules</li><li>Assessments by email, where questions go out and answers come back</li><li>The security setup, and PDF documents made with Conga</li><li>Data migration with Data Loader</li></ul><h3>Keeping data clean</h3><p>External IDs match incoming records with existing ones, so repeated loads update a record instead of duplicating it.</p></section>
+<section id="support"><h2>Case management and SLA tracking</h2><p class="kind">Customer support operation. Live.</p><p>The team needed clearer control of incoming cases and response deadlines.</p><h3>What I worked on</h3><ul><li>Email-to-Case, so support emails become cases</li><li>Deadlines tracked with Entitlements and Milestones</li><li>Flows and escalation rules that alert a manager when a case runs late</li></ul></section>
+</div></div>
+
+<style>
+.band{position:relative;z-index:3;padding:clamp(48px,7vw,96px) max(5vw,16px)}.in{max-width:1200px;margin:auto}
+#skills{background:var(--sun);color:var(--deep)}#skills :focus-visible{outline-color:var(--deep)}
+.cert{list-style:none;padding:0;margin:30px 0 46px;display:flex;flex-wrap:wrap;gap:12px}.cert li{padding:15px 22px;border-radius:99px;background:var(--deep);color:#fff;font-weight:700}.cert li:first-child{background:#c8371a;font-size:clamp(19px,2.5vw,28px);width:100%;padding:22px 28px;border-radius:26px}
+.sk{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:26px 48px}.sk dt{font-weight:700}
+.jobs{margin-top:28px}.jobs>div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.4fr);gap:4px 40px;padding:20px 0;border-top:1px solid #ffffff38}.jobs dt{color:var(--sun);font-weight:500}.jobs dd p{color:var(--soft)}.jobs b{font-size:19px}
+#experience{background:var(--deep)}#contact{background:var(--coral);color:#2d0b02}#contact :focus-visible{outline-color:#2d0b02}#contact p{font-size:clamp(19px,3vw,32px);font-weight:700;margin-top:20px;overflow-wrap:anywhere}#contact .btn{background:#2d0b02;color:#fff;border-color:#2d0b02;margin-top:22px}
+@media(max-width:640px){.jobs>div{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="skills"><div class="in"><h2>Certified five times</h2><ul class="cert"><li>Sharing and Visibility Architect</li><li>Service Cloud Consultant</li><li>Platform Developer I</li><li>Platform App Builder</li><li>Administrator</li></ul>
+<dl class="sk"><div><dt>Sales Cloud</dt><dd>Lead and opportunity management, accounts and contacts, lead assignment, approvals, pipeline reports and dashboards</dd></div><div><dt>Service Cloud</dt><dd>Case management, Email-to-Case, Omni-Channel, case assignment and escalation rules, Entitlements and Milestones</dd></div><div><dt>Experience Cloud</dt><dd>Customer and partner portals, self-service sites, custom LWC pages, external user management and sharing</dd></div><div><dt>Development</dt><dd>Apex triggers, batch, future and invocable methods, LWC, Aura, Visualforce, SOQL and SOSL</dd></div><div><dt>Automation</dt><dd>Flow, approval processes, validation rules, record types, Dynamic Forms, duplicate management</dd></div><div><dt>MuleSoft</dt><dd>API-led integration, connecting Salesforce with other systems through reusable APIs</dd></div><div><dt>Integration</dt><dd>REST and SOAP APIs, scheduled and scripted data loads</dd></div><div><dt>Release and data</dt><dd>Copado, Change Sets, Data Loader, data migration</dd></div><div><dt>Connected apps</dt><dd>GoMeddo scheduling, Conga documents, Einstein Activity Capture for Gmail and Outlook</dd></div><div><dt>Security</dt><dd>Profiles, permission sets, role hierarchy, sharing and visibility design</dd></div><div><dt>Other languages</dt><dd>C#, Java, JavaScript, HTML, CSS, SQL</dd></div></dl></div></section>
+<section class="band" id="experience"><div class="in"><h2>Experience</h2><dl class="jobs">
+<div><dt>November 2021 to now</dt><dd><b>Technical Consultant (Salesforce), Tectonic</b><p>Sales, Service and Experience Cloud solutions for multiple clients, from requirements workshops to go-live support, including REST and SOAP integrations.</p></dd></div>
+<div><dt>February to October 2021</dt><dd><b>Senior Software Engineer, Nasfia</b><p>Led .NET development projects with cross-functional teams.</p></dd></div>
+<div><dt>March 2018 to January 2021</dt><dd><b>Mid-Level Software Engineer, LiveTecs Solution</b><p>Built, tested and maintained .NET applications.</p></dd></div>
+<div><dt>October 2017 to February 2018</dt><dd><b>Software Developer, DigiSol Technologies</b><p>Developed and tested .NET software.</p></dd></div>
+<div><dt>Education</dt><dd><b>Bahria University, Karachi Campus</b><p>Master in Software Engineering, 2019 to 2021. Bachelors in Software Engineering, 2013 to 2017.</p></dd></div></dl></div></section></main>
+<footer class="band" id="contact"><div class="in"><h2>Need another district built?</h2><p><a href="mailto:adnannaz95@yahoo.com">adnannaz95@yahoo.com</a><br><a href="tel:+923442125605">+92 344 2125605</a></p><a class="btn" style="margin-right:10px" href="https://wa.me/923442125605">Message me on WhatsApp</a><a class="btn" href="https://www.linkedin.com/in/muhammad-adnan-naz-6b4672b2/">View LinkedIn profile</a></div></footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>{
+const stage=document.getElementById('stage'),cv=document.getElementById('city'),calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const ids=['resort','venues','travel','health','support'],labels=['Resort','20+ venues','Group travel','Public health','Support desk'];
+const go=id=>document.getElementById(id).scrollIntoView({behavior:calm?'auto':'smooth'});
+try{
+const T=THREE,ren=new T.WebGLRenderer({canvas:cv,antialias:true,alpha:true}),sc=new T.Scene(),cam=new T.PerspectiveCamera(32,1,.1,120);
+ren.setPixelRatio(Math.min(devicePixelRatio,1.75));ren.outputEncoding=T.sRGBEncoding;ren.shadowMap.enabled=true;ren.shadowMap.type=T.PCFSoftShadowMap;
+sc.fog=new T.Fog(new T.Color(0x17647a).convertSRGBToLinear(),26,72);sc.add(new T.HemisphereLight(0xcfeaff,0x4a6f8c,.8));
+const sun=new T.DirectionalLight(0xffe2bd,1.0);sun.position.set(14,20,9);sun.castShadow=true;sun.shadow.mapSize.set(2048,2048);Object.assign(sun.shadow.camera,{left:-15,right:15,top:15,bottom:-15,far:60});sun.shadow.bias=-.0006;sun.shadow.normalBias=.03;sc.add(sun);
+const C={cream:0xfff0d9,coral:0xff7d5c,sun:0xffd166,teal:0x2ec4b6,blue:0x3f7de0,dark:0x12435a,grass:0x58b98a,snow:0xffffff,wood:0xb86b45,road:0x8fd0dd,lit:0xfff0a8},mats={};
+const mat=(c,glow)=>mats[c+(glow?'g':'')]||(mats[c+(glow?'g':'')]=new T[glow?'MeshBasicMaterial':'MeshLambertMaterial']({color:new T.Color(c).convertSRGBToLinear()}));
+const add=(g,geo,x,y,z,c,glow)=>{const m=new T.Mesh(geo,mat(c,glow));m.position.set(x,y,z);m.castShadow=!glow;m.receiveShadow=!glow;g.add(m);return m};
+const box=(g,x,y,z,w,h,d,c,glow)=>add(g,new T.BoxGeometry(w,h,d),x,y+h/2,z,c,glow);
+const cyl=(g,x,y,z,a,b,h,n,c,glow)=>add(g,new T.CylinderGeometry(a,b,h,n),x,y+h/2,z,c,glow);
+const roof=(g,x,y,z,w,h,c)=>{const m=cyl(g,x,y,z,0,w*.78,h,4,c);m.rotation.y=Math.PI/4;return m};
+const tree=(g,x,z,s=1)=>{cyl(g,x,0,z,.05*s,.05*s,.2*s,6,C.wood);cyl(g,x,.18*s,z,0,.27*s,.75*s,7,0x2f9470)};
+const wins=(g,x,y,z,w,d,cols,rows,s=.17,gap=.42)=>{for(let r=0;r<rows;r++)for(let i=0;i<cols;i++)if((i*3+r*5)%7!==1){const o=(i-(cols-1)/2);box(g,x+o*w/cols,y+r*gap,z,s,s*1.3,d+.03,C.lit,1);box(g,x,y+r*gap,z+o*d/cols,w+.03,s*1.3,s,C.lit,1)}};
+const R=8.2,ang=i=>i/5*Math.PI*2,spots=[],hits=[];
+const plate=(r,c)=>{const g=new T.Group();cyl(g,0,-.4,0,r,r,.4,6,c);cyl(g,0,-1.5,0,r*.97,r*.45,1.1,6,C.dark);return g};
+const hub=plate(2.7,C.cream);sc.add(hub);
+cyl(hub,0,0,0,1.5,1.65,.5,24,C.blue);cyl(hub,0,.5,0,1,1.1,2.6,24,C.snow);for(let k=0;k<4;k++)cyl(hub,0,.9+k*.55,0,1.09,1.09,.14,24,k%2?C.sun:C.coral,1);cyl(hub,0,3.1,0,1.4,1,.5,24,C.blue);cyl(hub,0,3.6,0,.06,.06,1.1,8,C.snow);const beacon=add(hub,new T.SphereGeometry(.22,16,12),0,4.8,0,C.sun,1);
+const D=ids.map((id,i)=>{const g=plate(2.85,i%2?C.cream:C.grass),a=ang(i);g.position.set(Math.sin(a)*R,0,Math.cos(a)*R);g.rotation.y=a;g.userData.id=id;sc.add(g);spots.push(g.position);hits.push(g);const rd=box(sc,Math.sin(a)*R/2,-.3,Math.cos(a)*R/2,.55,.14,R-4.4,C.road);rd.rotation.y=a;return g});
+{const g=D[0];cyl(g,-1.1,0,-1,0,1.5,2.7,7,0x4f8fa8);cyl(g,-1.1,1.55,-1,0,.66,1.2,7,C.snow);cyl(g,.35,0,-1.55,0,1,1.7,7,0x5d9db5);cyl(g,.35,1,-1.55,0,.43,.74,7,C.snow);box(g,1.1,0,.05,1.4,.95,1.1,C.wood);wins(g,1.1,.35,.05,1.4,1.1,3,1,.22);roof(g,1.1,.95,.05,1.5,.85,C.coral);cyl(g,-.55,0,1.15,.85,.85,.12,28,C.snow);cyl(g,-.55,.03,1.15,.72,.72,.12,28,0x4fe0e6,1);[[-1.9,.3],[-1.5,.75],[2,.95],[.55,1.75],[1.9,-.9],[-1.7,1.3]].forEach(p=>tree(g,...p))}
+{const g=D[1],cs=[C.coral,C.sun,C.teal,C.blue,C.snow];let n=0;for(let x=-2;x<=2;x++)for(let z=-2;z<=2;z++){if(Math.abs(x)===2&&Math.abs(z)===2)continue;const h=.4+((x*7+z*11+40)%5)*.13,c=cs[n++%5];box(g,x*.8,0,z*.8,.52,h,.52,c);roof(g,x*.8,h,z*.8,.56,.32,cs[(n+1)%5]);box(g,x*.8,.12,z*.8,.15,.2,.55,C.lit,1)}}
+const plane=new T.Group(),wheel=new T.Group();
+{const g=D[2];box(g,-.6,0,-.6,1.5,3.3,1.3,C.blue);wins(g,-.6,.35,-.6,1.5,1.3,4,7);box(g,-.6,3.3,-.6,1.65,.16,1.45,C.sun);box(g,.95,0,-.4,1.2,1.7,1.2,C.coral);wins(g,.95,.35,-.4,1.2,1.2,3,3);box(g,0,.01,1.35,3.4,.04,.75,C.dark);for(let k=-3;k<4;k++)box(g,k*.45,.05,1.35,.22,.02,.06,C.snow,1);tree(g,2.1,.5);tree(g,-2,.45);tree(g,-2,-.6,1.2);
+const f=cyl(plane,0,0,0,.13,.17,1.25,12,C.snow);f.position.y=0;f.rotation.x=Math.PI/2;box(plane,0,-.02,.05,1.5,.05,.32,C.coral);box(plane,0,.03,-.52,.55,.04,.2,C.coral);box(plane,0,.05,-.55,.05,.35,.22,C.sun);g.add(plane)}
+{const g=D[3];box(g,0,0,-.5,3,1.3,1.5,C.snow);wins(g,0,.3,-.5,3,1.5,6,2,.18,.48);box(g,0,0,-.4,1.15,2.3,1.6,C.teal);box(g,0,1.45,.42,.18,.62,.04,C.snow,1);box(g,0,1.67,.42,.62,.18,.04,C.snow,1);box(g,0,0,.41,.42,.55,.04,C.lit,1);box(g,0,.01,1.35,.55,.03,1.5,C.road);[[-1,1],[1,1],[-1.5,1.4],[1.5,1.4],[-.75,1.75],[.75,1.75]].forEach(p=>tree(g,...p,.85))}
+{const g=D[4];box(g,-.95,0,-.35,1.7,1.25,1.7,C.sun);wins(g,-.95,.3,-.35,1.7,1.7,4,2,.18,.45);box(g,.75,0,-.35,1.15,2.9,1.15,C.coral);roof(g,.75,2.9,-.35,1.25,.8,C.dark);const fc=cyl(g,.75,0,0,.46,.46,.06,32,C.snow,1);fc.rotation.x=Math.PI/2;fc.position.set(.75,2.3,.25);wheel.position.set(.75,2.3,.3);box(wheel,0,0,0,.06,.36,.02,C.dark,1);g.add(wheel);box(g,.75,2.28,.29,.24,.05,.02,C.dark,1);[[-1.2,1.35],[0,1.55],[1.2,1.35]].forEach(([x,z])=>{box(g,x,.05,z,.75,.48,.08,C.snow);const v=box(g,x,.27,z+.05,.3,.3,.02,C.coral);v.rotation.z=Math.PI/4});tree(g,2.1,.3);tree(g,-2.15,.3)}
+const dots=ids.flatMap((_,i)=>[0,.5].map(o=>({i,o,m:add(sc,new T.SphereGeometry(.13,12,8),0,0,0,i%2?C.coral:C.sun,1)})));
+const tags=ids.map((id,i)=>{const a=document.createElement('a');a.className='tag';a.href='#'+id;a.textContent=labels[i];stage.append(a);return a});
+let W=1,H=1,act=-1,seen=true,th=.35;const cur={a:.35,r:30,h:15,x:0,y:.6,z:0},v=new T.Vector3();
+const size=()=>{W=stage.clientWidth;H=stage.clientHeight;ren.setSize(W,H,false);cam.aspect=W/H;cam.updateProjectionMatrix()};
+const goal=()=>{const k=Math.max(1,1.12/cam.aspect);if(act<0)return{a:th,r:29*k,h:16*k,x:0,y:.4,z:0};const s=spots[act],a=ang(act)+.42;return{a,r:12.5*k,h:6.4*k,x:s.x,y:1,z:s.z}};
+let last=0;const frame=t=>{requestAnimationFrame(frame);if(!seen||document.hidden)return;const dt=Math.min(.05,(t-last)/1000);last=t;if(!calm&&act<0&&!drag)th+=dt*.09;const g=goal(),e=calm?1:1-Math.exp(-dt*2.8);let da=(g.a-cur.a)%(Math.PI*2);if(da>Math.PI)da-=Math.PI*2;if(da<-Math.PI)da+=Math.PI*2;cur.a+=da*e;for(const k of'rhxyz')cur[k]+=(g[k]-cur[k])*e;
+cam.position.set(cur.x+Math.sin(cur.a)*cur.r,cur.y+cur.h,cur.z+Math.cos(cur.a)*cur.r);cam.lookAt(cur.x,cur.y,cur.z);
+const q=calm?0:t/1000;dots.forEach(d=>{const p=(q*.22+d.o)%1,r=2.4+p*(R-4.8),a=ang(d.i);d.m.position.set(Math.sin(a)*r,-.02,Math.cos(a)*r)});plane.position.set(Math.cos(q*.6)*2.1,4.1+Math.sin(q)*.15,Math.sin(q*.6)*1.7);plane.rotation.y=-q*.6;wheel.rotation.z=-q*.8;beacon.scale.setScalar(1+Math.sin(q*2.4)*.16);
+ren.render(sc,cam);ren.shadowMap.autoUpdate=false;
+if(act<0)tags.forEach((el,i)=>{v.copy(spots[i]);v.y=i===2?4:3;v.project(cam);const w=el.offsetWidth;el.style.transform=`translate(${Math.max(6,Math.min(W-w-6,(v.x+1)/2*W-w/2))}px,${Math.max(W<821&&innerWidth<821?88:60,(1-v.y)/2*H-16)}px)`})};
+let drag=null,moved=0;cv.addEventListener('pointerdown',e=>{drag=e.clientX;moved=0});addEventListener('pointermove',e=>{if(drag===null)return;const d=e.clientX-drag;moved+=Math.abs(d);if(act<0)th-=d*.008;drag=e.clientX});addEventListener('pointerup',()=>{drag=null});addEventListener('pointercancel',()=>{drag=null});
+cv.addEventListener('click',e=>{if(moved>6)return;const b=cv.getBoundingClientRect(),rc=new T.Raycaster();rc.setFromCamera({x:(e.clientX-b.left)/b.width*2-1,y:1-(e.clientY-b.top)/b.height*2},cam);let o=rc.intersectObjects(hits,true)[0]?.object;while(o&&!o.userData.id)o=o.parent;if(o)go(o.userData.id)});
+const pick=()=>{const small=innerWidth<=820,line=innerHeight*(small?.7:.5);let n=-1;ids.forEach((id,i)=>{if(document.getElementById(id).getBoundingClientRect().top<line)n=i});if(n!==act){if(n<0)th=cur.a;act=n;stage.classList.toggle('near',n>=0)}seen=stage.getBoundingClientRect().bottom>0};
+addEventListener('scroll',pick,{passive:true});const ro=new ResizeObserver(size);ro.observe(stage);size();pick();requestAnimationFrame(frame);
+}catch(err){document.documentElement.classList.add('nogl')}
+}</script>
+</body></html>
